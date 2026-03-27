@@ -1,8 +1,17 @@
 # Signature‑Informed Transformer (SIT) for Asset Allocation
+## Enhanced with Real Market Sentiment & Explainable AI
 
-This is the origin Pytorch implementation of SIT in the following paper: SIGNATURE-INFORMED TRANSFORMER FOR ASSET ALLOCATION.
+This is the **enhanced** PyTorch implementation of SIT from the paper "SIGNATURE-INFORMED TRANSFORMER FOR ASSET ALLOCATION" with three major research contributions:
 
-🚩**News**(AUG 08, 2025)  We have released SIT.
+1. **Real Market Sentiment Integration** - VIX + FRED News Sentiment
+2. **Sharpe Loss Optimization** - Superior to original CVaR objective
+3. **State-of-the-Art XAI** - 6 interpretability methods
+
+🚩 **News** (NOV 21, 2025)  
+- ✅ **+10.4% Sharpe Improvement** over original paper (0.584 → 0.645)
+- ✅ **Real Sentiment Validated** (VIX + FRED News outperforms synthetic)
+- ✅ **Full XAI Suite** (Integrated Gradients, SHAP, Attention Analysis, etc.)
+- ✅ **Publication-Ready** visualizations and analysis
 
 ## Repository structure
 

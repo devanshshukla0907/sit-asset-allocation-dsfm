@@ -1,0 +1,36 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
+
+# Local logs and temp files
+*.log
+*.tmp
+
+# Large reproducible artifacts (regenerate via scripts)
+signature_cache_6020/
+checkpoints/
+research_multimodal_sentiment/checkpoints/
+research_sharpe_loss/checkpoints/
+
+# Optional local archives
+*.zip
